@@ -1,13 +1,12 @@
 ---
 title: Dmitry Kopitkov
 subtitle: Ph.D. Student
-field : Robotics
-job_title: Ph.D. Student
-category: past_phd
+graduation: 2020
+category: alumni
 layout: team_member_personal_page
-image: 
+image: /img/team/DmitryKopitkov.jpeg
 link-new-tab: true
-next: Ph.D. student at ANPL
+next-position: Ph.D. student at ANPL
 
 twitter: 
 youtube: 
