@@ -1,14 +1,13 @@
 ---
 title: Andrey Zhitnikov
-subtitle: Ph.D. Student
+subtitle: Postdoctoral fellow
 field : Robotics
-faculty : TASP
-category: phd_students
+category: staff
 layout: team_member_personal_page
 image: /img/team/AndreyZhitnikov.jpeg
 link-new-tab: true
 bio:
-    - Ph.D. TASP, Technion, since 2020
+    - Ph.D. TASP, Technion, 2024
     - M.Sc. Electrical Engineering, Technion, 2018
     - B.Sc. Summa Cum Laude, Electrical Engineering, Tel Aviv University, 2014
 
