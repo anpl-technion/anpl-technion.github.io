@@ -1,14 +1,16 @@
 ---
 title: Ohad Levy-Or
-subtitle: M.Sc. Student
+subtitle: M.Sc. 
+graduation: 2024
 field : Robotics
 faculty : TASP
-category: master_student
+category: alumni
 layout: team_member_personal_page
 image: /img/team/OhadLevyOr.jpeg
 link-new-tab: true
+next-position: Ph.D. student
 bio:
-    - M.Sc. TASP, Technion, since 2022
+    - M.Sc. TASP, Technion, 2024
     - B.Sc. Super Cum Laude, Mechanical Engineering, Technion, 2021
 
 twitter: 
@@ -20,7 +22,7 @@ facebook:
 linkedin: https://www.linkedin.com/in/ohad-levy-or/
 ---
 
-<!-- ## ANPL Publications:
+## ANPL Publications:
 
 {% bibliography -q @*[author ~= \bLevy-Or\b] --group_by none --order descending %}
- -->
+
