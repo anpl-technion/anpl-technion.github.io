@@ -14,7 +14,11 @@ bio:
 twitter: 
 youtube: 
 github: 
+<<<<<<< HEAD
 email: idanlev@campus.technion.ac.il
+=======
+email: idanlev@campus.technion.ac.il
+>>>>>>> origin/main
 bitbucket: 
 facebook: 
 linkedin: 
