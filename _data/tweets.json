@@ -1,5 +1,20 @@
 [
   {
+    "id": "2124157853774807378",
+    "text": "The paper \"Anytime Density-Adaptive Planning in ρPOMDPs\" has been published in IEEE RA-L.\nhttps://t.co/IhDMNoGYCs",
+    "created_at": "2026-11-21T15:07:51.000Z",
+    "account": "ANPL_Technion",
+    "handle": "@ANPL_Technion",
+    "link": "https://twitter.com/ANPL_Technion/status/2124157853774807378",
+    "urls": [
+      {
+        "display_url": "ieeexplore.ieee.org/documen…",
+        "expanded_url": "https://ieeexplore.ieee.org/document/11802888",
+        "url": "https://t.co/IhDMNoGYCs"
+      }
+    ]
+  },
+  {
     "id": "2121218695272005990",
     "text": "The paper \"Accelerated Online Risk-Averse Policy Evaluation in POMDPs with Theoretical Guarantees and Novel CVaR Bounds\" has been published in the Journal of Artificial Intelligence Research (JAIR).\nhttps://t.co/fGqW08l56F",
     "created_at": "2026-11-13T12:28:41.000Z",
@@ -56,21 +71,6 @@
         "display_url": "arxiv.org/abs/2609.35874",
         "expanded_url": "https://arxiv.org/abs/2609.35874",
         "url": "https://t.co/v6eaLmoHib"
-      }
-    ]
-  },
-  {
-    "id": "2105993127769055445",
-    "text": "The paper \"Graph Sparse Sampling: Breaking the Curse of the Horizon in Continuous MDP Planning\" has been accepted for publication at NeurIPS 2026.\nhttps://t.co/nkdex8JcCB",
-    "created_at": "2026-10-02T12:07:43.000Z",
-    "account": "ANPL_Technion",
-    "handle": "@ANPL_Technion",
-    "link": "https://twitter.com/ANPL_Technion/status/2105993127769055445",
-    "urls": [
-      {
-        "display_url": "arxiv.org/abs/2607.05359",
-        "expanded_url": "https://arxiv.org/abs/2607.05359",
-        "url": "https://t.co/nkdex8JcCB"
       }
     ]
   },
