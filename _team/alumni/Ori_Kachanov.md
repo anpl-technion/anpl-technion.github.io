@@ -1,14 +1,15 @@
 ---
 title: Ori Kachanov
-subtitle: M.Sc. Student
+subtitle: M.Sc. 
+graduation: 2026
 field : Robotics
 faculty : Applied Math
-category: master_student
+category: alumni
 layout: team_member_personal_page
 image: /img/team/OriKachanov.jpg
 link-new-tab: true
 bio:
-    - M.Sc. Applied Math, Technion, since 2024
+    - M.Sc. Applied Math, Technion, 2026
     - B.Sc, Mathematics and Computer Science, Technion 2024
 
 twitter: 
