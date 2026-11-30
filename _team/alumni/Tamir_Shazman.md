@@ -8,6 +8,7 @@ category: alumni
 layout: team_member_personal_page
 image: /img/team/TamirShazman.jpg
 link-new-tab: true
+next-position: Fetcherr
 bio:
     - M.Sc. Data and Decision Sciences, Technion, 2026
     - B.Sc. Data Science and Engineering, Technion, 2023
