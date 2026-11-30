@@ -7,7 +7,7 @@ category: alumni
 layout: team_member_personal_page
 image: /img/team/OriSztyglic.jpeg
 link-new-tab: true
-next-position: Mobileye
+next-position: Wayve
 bio:
     - M.Sc. CS, Technion, 2021
     - B.Sc. EE, Technion, 2019
