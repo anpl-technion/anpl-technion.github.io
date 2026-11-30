@@ -7,7 +7,7 @@ category: alumni
 layout: team_member_personal_page
 image: /img/team/RoeeMor.jpg
 link-new-tab: true
-next-position: Lulav
+next-position: Rafael
 bio:
     - M.Sc. CS, Technion, 2022
     
