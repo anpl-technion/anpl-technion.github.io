@@ -1,5 +1,28 @@
 [
   {
+    "id": "2128827503548538995",
+    "text": "We will present the papers “Graph Sparse Sampling: Breaking the Curse of the Horizon in Continuous MDP Planning” and “Risk-Averse Online POMDP Planning via CVaR of the Immediate Cost with Performance Guarantees” at NeurIPS next week.",
+    "created_at": "2026-12-04T12:23:23.000Z",
+    "account": "vadim_indelman",
+    "handle": "@vadim_indelman",
+    "link": "https://twitter.com/vadim_indelman/status/2128827503548538995"
+  },
+  {
+    "id": "2128826319442215052",
+    "text": "A preprint entitled \"Online Planning for Continuous Robust POMDPs with Formal Guarantees\" has been published on arXiv.\nhttps://t.co/wILs87AT88",
+    "created_at": "2026-12-04T12:18:40.000Z",
+    "account": "ANPL_Technion",
+    "handle": "@ANPL_Technion",
+    "link": "https://twitter.com/ANPL_Technion/status/2128826319442215052",
+    "urls": [
+      {
+        "display_url": "arxiv.org/abs/2612.05173",
+        "expanded_url": "https://arxiv.org/abs/2612.05173",
+        "url": "https://t.co/wILs87AT88"
+      }
+    ]
+  },
+  {
     "id": "2124157853774807378",
     "text": "The paper \"Anytime Density-Adaptive Planning in ρPOMDPs\" has been published in IEEE RA-L.\nhttps://t.co/IhDMNoGYCs",
     "created_at": "2026-11-21T15:07:51.000Z",
@@ -60,21 +83,6 @@
     ]
   },
   {
-    "id": "2105993375279145453",
-    "text": "The paper \"Risk-Averse Online POMDP Planning via CVaR of the Immediate Cost with Performance Guarantees\" has been accepted for publication at NeurIPS 2026.\nhttps://t.co/v6eaLmoHib",
-    "created_at": "2026-10-02T12:08:42.000Z",
-    "account": "ANPL_Technion",
-    "handle": "@ANPL_Technion",
-    "link": "https://twitter.com/ANPL_Technion/status/2105993375279145453",
-    "urls": [
-      {
-        "display_url": "arxiv.org/abs/2609.35874",
-        "expanded_url": "https://arxiv.org/abs/2609.35874",
-        "url": "https://t.co/v6eaLmoHib"
-      }
-    ]
-  },
-  {
     "id": "2089059071529738415",
     "text": "We will present the paper \"Action-Gradient Monte Carlo Tree Search for Non-Parametric Continuous (PO)MDPs” at IJCAI-ECAI 2026 this week.",
     "created_at": "2026-08-16T18:37:50.000Z",
@@ -94,26 +102,6 @@
         "display_url": "lnkd.in/dP7PwTtj",
         "expanded_url": "https://lnkd.in/dP7PwTtj",
         "url": "https://t.co/5JdjGOGoHr"
-      }
-    ]
-  },
-  {
-    "id": "2058451075326201899",
-    "text": "We will present two recent RA-L and T-RO papers at  next week:\nhttps://t.co/UvVs5UTKUN\nhttps://t.co/gt3hskPshy",
-    "created_at": "2026-05-24T07:32:35.000Z",
-    "account": "vadim_indelman",
-    "handle": "@vadim_indelman",
-    "link": "https://twitter.com/vadim_indelman/status/2058451075326201899",
-    "urls": [
-      {
-        "display_url": "lnkd.in/dQPieTTa",
-        "expanded_url": "https://lnkd.in/dQPieTTa",
-        "url": "https://t.co/UvVs5UTKUN"
-      },
-      {
-        "display_url": "lnkd.in/d7ya3NHB",
-        "expanded_url": "https://lnkd.in/d7ya3NHB",
-        "url": "https://t.co/gt3hskPshy"
       }
     ]
   }
