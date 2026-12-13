@@ -21,3 +21,6 @@ facebook:
 linkedin: 
 ---
 
+## ANPL Publications:
+
+{% bibliography -q @*[author ~= \bKachanov\b] --group_by none --order descending %}
