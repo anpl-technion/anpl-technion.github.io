@@ -10,10 +10,11 @@ sort: price
 <!-- # research -->
 
 <p class="title is-3">Research Overview</p>
-<p class="title is-5">Robotics Seminars at MIT and Northeastern University (from May 2025):</p>
+
+<p class="title is-5">MIT Seminar (December 2026):</p>
 
 <div style="display: flex; justify-content: center;">
-    <iframe width="50%" height="315" src="https://www.youtube.com/embed/LMl25TcW0TA?si=dvxsOojjKjmGq4v5" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>    
+    <iframe width="50%" height="315" src="https://www.youtube.com/embed/pA30wbsXwvA?si=QXq_FvhYfHnh2uQ7" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>    
 </div>
 
 <p class="title is-5">Short Talks (from 2024, 2022 and 2019):</p>
